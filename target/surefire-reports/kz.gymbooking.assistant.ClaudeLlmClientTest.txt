@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: kz.gymbooking.assistant.ClaudeLlmClientTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.370 s -- in kz.gymbooking.assistant.ClaudeLlmClientTest
